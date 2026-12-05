@@ -12,8 +12,8 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=tahaaamirsheikh99-pixel&label=Profile%20Views&color=a78bfa&style=flat-square" alt="Profile Views" />
-<img src="https://img.shields.io/github/followers/tahaaamirsheikh99-pixel?label=Followers&style=flat-square&color=a78bfa&labelColor=0d1117" alt="Followers" />
+<img src="https://komarev.com/ghpvc/?username=taha-aamir-sheikh&label=Profile%20Views&color=a78bfa&style=flat-square" alt="Profile Views" />
+<img src="https://img.shields.io/github/followers/taha-aamir-sheikh?label=Followers&style=flat-square&color=a78bfa&labelColor=0d1117" alt="Followers" />
 
 </div>
 
@@ -80,12 +80,12 @@ Frontend engineer building scalable, production-ready interfaces with a TypeScri
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=tahaaamirsheikh99-pixel&show_icons=true&theme=nord&hide_border=false&border_color=a78bfa&title_color=a78bfa&icon_color=a78bfa&text_color=ffffff&bg_color=0d1117" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tahaaamirsheikh99-pixel&layout=compact&theme=nord&hide_border=false&border_color=a78bfa&title_color=a78bfa&text_color=ffffff&bg_color=0d1117" alt="Top Languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=taha-aamir-sheikh&show_icons=true&theme=nord&hide_border=false&border_color=a78bfa&title_color=a78bfa&icon_color=a78bfa&text_color=ffffff&bg_color=0d1117" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=taha-aamir-sheikh&layout=compact&theme=nord&hide_border=false&border_color=a78bfa&title_color=a78bfa&text_color=ffffff&bg_color=0d1117" alt="Top Languages" />
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=tahaaamirsheikh99-pixel&theme=nord&hide_border=false&border=a78bfa&ring=a78bfa&fire=a78bfa&currStreakLabel=a78bfa&background=0d1117" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=taha-aamir-sheikh&theme=nord&hide_border=false&border=a78bfa&ring=a78bfa&fire=a78bfa&currStreakLabel=a78bfa&background=0d1117" alt="GitHub Streak" />
 
 </div>
 
@@ -95,7 +95,7 @@ Frontend engineer building scalable, production-ready interfaces with a TypeScri
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=tahaaamirsheikh99-pixel&theme=nord&no-frame=true&no-bg=true&margin-w=8&margin-h=8&column=7" alt="GitHub Trophies" />
+<img src="https://github-profile-trophy.vercel.app/?username=taha-aamir-sheikh&theme=nord&no-frame=true&no-bg=true&margin-w=8&margin-h=8&column=7" alt="GitHub Trophies" />
 
 </div>
 
@@ -105,7 +105,7 @@ Frontend engineer building scalable, production-ready interfaces with a TypeScri
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=tahaaamirsheikh99-pixel&theme=github-compact&bg_color=0d1117&color=a78bfa&line=a78bfa&point=ffffff&hide_border=false&border_color=a78bfa&area=true" alt="Activity Graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=taha-aamir-sheikh&theme=github-compact&bg_color=0d1117&color=a78bfa&line=a78bfa&point=ffffff&hide_border=false&border_color=a78bfa&area=true" alt="Activity Graph" />
 
 </div>
 
@@ -124,7 +124,7 @@ Frontend engineer building scalable, production-ready interfaces with a TypeScri
 <a href="mailto:tahaaamirsheikh99@gmail.com">
   <img src="https://img.shields.io/badge/Email-a78bfa?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email" />
 </a>
-<a href="https://github.com/tahaaamirsheikh99-pixel">
+<a href="https://github.com/taha-aamir-sheikh">
   <img src="https://img.shields.io/badge/GitHub-a78bfa?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="GitHub" />
 </a>
 
