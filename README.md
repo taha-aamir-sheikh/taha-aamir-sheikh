@@ -26,7 +26,7 @@
 - **End-to-end ownership.** I take features from database schema to API to UI, and ship them to production.
 - **Performance that users feel.** Cut API response times at Naqvid by tightening queries and payloads.
 - **Reusable systems.** Built UI modules adopted across multiple client products, reducing duplicate code.
-- **AI in real products.** Shipped chat assistants and AI workflows that paying customers use.
+- **AI in real products.** Shipped chat assistants and AI workflows in live client products.
 
 ## Stack
 
