@@ -14,6 +14,8 @@
 
 ## Selected work
 
+Production apps with real users. The Transporter, HI-Bot and ViralThumbnail are client products I built at Naqvid; Al-Wasay Mangoes is my own full-stack build.
+
 | Product | What it is | My role | Stack |
 |---|---|---|---|
 | **[The Transporter](https://transporter-new.vercel.app/)** | Industry platform for Australian transport: AI news feed, fleet marketplace, TMS modules | Frontend UI, product flows, TMS modules | Next.js · Node.js · Express · MongoDB |
