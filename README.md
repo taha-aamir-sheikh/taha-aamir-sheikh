@@ -25,6 +25,8 @@
 
 ## 👋 Hi, I'm Taha
 
+<img src="./avatar.png" align="right" width="160" alt="Taha Aamir Sheikh" />
+
 I'm a frontend engineer who builds **fast, clean, production-ready web apps** with a TypeScript-first workflow. I care about maintainable code, reusable components, and type safety that catches bugs before users ever see them.
 
 Right now I'm a **Frontend Intern at Naqvid** and a student at **NUML University**, shipping real features while I study.
