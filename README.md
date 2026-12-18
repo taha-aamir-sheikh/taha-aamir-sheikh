@@ -1,22 +1,22 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=a78bfa&height=200&section=header&text=Taha%20Aamir%20Sheikh&fontSize=42&fontColor=ffffff&animation=twinkling&desc=Frontend%20Engineer%20%7C%20TypeScript%20%C2%B7%20Next.js%20%C2%B7%20React&descSize=18&descAlignY=62" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=a78bfa&height=200&section=header&text=Taha%20Aamir%20Sheikh&fontSize=42&fontColor=ffffff&animation=twinkling&desc=Full-Stack%20Engineer%20%7C%20TypeScript%20%C2%B7%20Next.js%20%C2%B7%20Node.js&descSize=18&descAlignY=62" />
 
 <div align="center">
 
 <a href="https://taha-sparkle-port.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=I+build+fast%2C+clean+web+apps+with+TypeScript;React+%C2%B7+Next.js+%C2%B7+Tailwind+CSS;Node.js+%C2%B7+Express.js+%C2%B7+MongoDB;Frontend+Intern+%40+Naqvid+%7C+Student+%40+NUML" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=I+build+full-stack+products%2C+end+to+end;Next.js+%C2%B7+React+%C2%B7+Tailwind+CSS;Node.js+%C2%B7+Express.js+%C2%B7+MongoDB;Full-Stack+Engineer+%40+Naqvid+%7C+Student+%40+NUML" alt="Typing SVG" />
 </a>
 
 <br/>
 
 <a href="mailto:tahaaamirsheikh99@gmail.com">
-  <img src="https://img.shields.io/badge/Open%20to%20Work-Internships%20%C2%B7%20Freelance%20%C2%B7%20Frontend%20Roles-a78bfa?style=for-the-badge&labelColor=0d1117" alt="Open to Work" />
+  <img src="https://img.shields.io/badge/Open%20to-Freelance%20%C2%B7%20Collaborations%20%C2%B7%20Full--Stack%20Roles-a78bfa?style=for-the-badge&labelColor=0d1117" alt="Open to Work" />
 </a>
 
 <br/><br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./dark_mode.svg">
-  <img src="./light_mode.svg" width="100%" alt="Taha Aamir Sheikh: Frontend Engineer, TypeScript, React, Next.js, Tailwind, Node.js. Frontend Intern at Naqvid, student at NUML University." />
+  <img src="./light_mode.svg" width="100%" alt="Taha Aamir Sheikh: Full-Stack Engineer at Naqvid, student at NUML University. TypeScript, React, Next.js, Tailwind, Node.js, Express, MongoDB." />
 </picture>
 
 </div>
@@ -25,17 +25,17 @@
 
 ## 👋 Hi, I'm Taha
 
-I'm a frontend engineer who builds **fast, clean, production-ready web apps** with a TypeScript-first workflow. I care about maintainable code, reusable components, and type safety that catches bugs before users ever see them.
+I'm a full-stack engineer who builds **complete products, end to end**: the interface, the API and the database. I work TypeScript-first and use AI-assisted workflows to ship fast without cutting corners on code quality.
 
-Right now I'm a **Frontend Intern at Naqvid** and a student at **NUML University**, shipping real features while I study.
+I work as a **Full-Stack Engineer at Naqvid** (since mid-2026), shipping production features while studying at **NUML University**.
 
 ## 🛠️ What I can build for you
 
 | | |
 |---|---|
-| **Websites & landing pages** | Responsive, fast-loading sites with Next.js and Tailwind CSS |
+| **Full products, end to end** | From idea to deployed app: Next.js frontend, Node.js API, MongoDB database |
 | **Dashboards & admin panels** | Full-stack apps with React, Node.js, Express and MongoDB |
-| **UI component systems** | Reusable, typed React components your team can build on |
+| **Websites & landing pages** | Responsive, fast-loading sites with Next.js and Tailwind CSS |
 
 📬 **Have a role or a project?** Email me at **tahaaamirsheikh99@gmail.com**.
 
@@ -47,8 +47,8 @@ Right now I'm a **Frontend Intern at Naqvid** and a student at **NUML University
 
 ## 🌱 Right now
 
-- Building scalable frontend systems with **Next.js in production**
-- Going deeper into **advanced TypeScript patterns**
+- Shipping production features as a **Full-Stack Engineer at Naqvid**
+- Using **AI-assisted workflows** to build and ship faster
 - Working on an **open-source project**, launching soon (⭐ follow to catch it first)
 
 ## 🧰 Tech stack
